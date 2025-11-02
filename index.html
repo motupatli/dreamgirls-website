@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SunoVerse — AI Music Drops</title>
+  <meta name="description" content="SunoVerse — AI generated tracks, fresh drops.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="site-title">✨ Dream Girls ✨</h1>
+   <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">SV</div>
+        <div class="title">
+          <h1>SunoVerse</h1>
+          <small>AI drops • Dark vibes</small>
+        </div>
+      </div>
+      <nav class="nav">
+        <button id="uploadDummy" title="(dev) add demo">Demo</button>
+        <a class="cta" id="deployLink" href="#" target="_blank">Deploy</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="playerColumn">
+        <div id="playerCard" class="playerCard">
+          <img id="playerCover" src="covers/placeholder.jpg" alt="cover">
+          <div class="meta">
+            <h2 id="playerTitle">SunoVerse</h2>
+            <p id="playerDesc">AI track — drop to listen.</p>
+            <div class="controlsRow">
+              <button id="playBtn" class="big">▶</button>
+              <div class="progressWrap">
+                <input id="seek" type="range" min="0" max="100" value="0">
+                <div class="time"><span id="cur">0:00</span> / <span id="dur">0:00</span></div>
+              </div>
+            </div>
+            <div class="smallBtns">
+              <button id="downloadBtn">⬇ Download</button>
+              <button id="likeBtn">♡ Like</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="nowPlaying">Now playing: <span id="nowPlaying">—</span></div>
+      </section>
+
+      <section class="listColumn">
+        <div class="grid" id="tracksGrid">
+          <!-- JS will populate -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <small>Made with code • SunoVerse • Host on GitHub Pages</small>
+    </footer>
+  </div>
+
+  <audio id="audio" preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
